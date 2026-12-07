@@ -1,0 +1,7 @@
+Lead ID,Company,Contact Name,Email,Domain,Status,Owner,Last Updated,Notes,Flags
+L-001,Northwind Freight Software,Amira Khan,amira.khan@northwind-demo.example,,Researching,Tazmir,,Synthetic row,
+L-002,Harborworks,Lee Park,lee.park@harborworks.example,harborworks.example,New,,,Synthetic row,
+L-003,BrightCart,Sam Ortiz,sam.ortiz@brightcart.example,,Contacted,,,Owner missing on purpose,
+L-004,BrightCart (dup),Sam Ortiz,SAM.ORTIZ@brightcart.example,,New,,,Same email as L-003,
+L-005,Oakline Demo,Jo Nguyen,jo.nguyen@oakline,,Qualified,Tazmir,,Bad email format on purpose,
+L-006,,Tess Holm,,,New,,,No company on purpose,
