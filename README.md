@@ -3,7 +3,7 @@
 A Google Apps Script template for a small lead tracker inside Google Sheets: a Leads sheet with a status dropdown, allowed-status-change rules, email format and duplicate flags, a Last Updated stamp, and a counts dashboard. The rules are plain JavaScript that is tested offline with Node.
 
 > **Limits you should know**
-> - **Only the logic and the sheet glue were tested, and only offline.** `tests/` runs `Code.gs` against a small in-memory fake of the Sheets API (`tests/fakes.js`). It has **not been run inside Google Sheets**, so menu, trigger and permission behaviour are untested.
+> - **Only the logic and the sheet glue were tested, and only offline.** `tests/` runs `Code.gs` against a small in-memory fake of the Sheets API (`tests/fakes.js`). It has **not been run inside Google Sheets** (an attempt was blocked; see [docs/live-test-status.md](docs/live-test-status.md), which also has a 5-minute manual check), so menu, trigger and permission behaviour are untested.
 > - Email checks are **format checks only**. They say nothing about whether an address exists or can receive mail.
 > - The script reads and writes only the spreadsheet it is attached to. It sends no email, makes no external requests and uses no Drive, Gmail or other Google services (a test checks the source for this).
 > - Sample rows are invented (`.example` domains). Do not paste real personal data into a public copy of the sheet.
